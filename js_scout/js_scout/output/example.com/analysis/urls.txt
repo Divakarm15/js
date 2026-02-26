@@ -1,0 +1,3 @@
+https://example.com/api/v1
+https://cdn.example.com/assets/app.bundle.js
+https://api.example.com/graphql

@@ -1,0 +1,21 @@
+# JS Scout - Requirements
+# Core HTTP
+httpx[http2]>=0.27.0
+requests>=2.31.0
+
+# HTML parsing (fallback scraper)
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+
+# Headless browser (optional - needed for --headless flag)
+playwright>=1.44.0
+
+# JavaScript AST analysis (optional but recommended)
+esprima>=4.0.1
+
+# Async support
+asyncio>=3.4.3
+
+# Utilities
+tqdm>=4.66.0
+colorama>=0.4.6

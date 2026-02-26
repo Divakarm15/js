@@ -1,0 +1,5 @@
+/api/v1/auth/login	[app.bundle.js]
+/api/v2/users	[app.bundle.js]
+/api/auth/login	[app.bundle.js]
+/api/internal/admin/users	[app.bundle.js]
+/graphql	[app.bundle.js]

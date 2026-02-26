@@ -1,0 +1,12 @@
+{
+  "https://cdn.example.com/assets/app.bundle.js": {
+    "url": "https://cdn.example.com/assets/app.bundle.js",
+    "sha256": "a3f5c2d8e1b4a7f0c9d6e3b2a1f8e5c4d7b0a9f6e3c2b1a8f5e4d3c0b9a8f7",
+    "size": 1024,
+    "content_type": "application/javascript",
+    "status": 200,
+    "minified": false,
+    "inline": false,
+    "filename": "app.bundle.js"
+  }
+}

@@ -1,0 +1,12 @@
+
+=== ADMIN ===
+  File: app.bundle.js Line 28: return axios.get("/api/internal/admin/users");
+
+=== DEBUG ===
+  File: app.bundle.js Line 14: debug: true,
+
+=== FEATUREFLAG ===
+  File: app.bundle.js Line 32: var featureFlags = {
+
+=== TODO ===
+  File: app.bundle.js Line 13: // TODO: Remove before production

@@ -1,0 +1,27 @@
+{
+  "target": "example.com",
+  "base_url": "https://example.com",
+  "scan_timestamp": "2026-02-26T10:00:00+00:00",
+  "scan_duration_seconds": 42.5,
+  "js_files": {
+    "total_discovered": 3,
+    "downloaded": 3,
+    "duplicates_skipped": 0,
+    "failed": 0,
+    "unique_files": 3
+  },
+  "analysis": {
+    "total_endpoints": 5,
+    "total_secrets": 1,
+    "high_risk_secrets": 0,
+    "total_keywords": 4,
+    "total_urls": 3
+  },
+  "risk_level": "MEDIUM",
+  "output_structure": {
+    "js_files": "js/",
+    "analysis": "analysis/",
+    "findings": "findings/",
+    "metadata": "metadata/"
+  }
+}
